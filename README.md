@@ -1,9 +1,6 @@
-# Sales-Analysis-Dashboard-Excel
-Sales Analysis Dashboard
+# # #💻 Sales Analysis Dashboard-Excel
 
-# # #💻 Sales Analysis Dashboard
-
-Description:
+## 🚀 Description:
 This project is a Sales Analysis Dashboard built to visualize, analyze, and track sales performance using interactive charts and tables. The dashboard provides insights into sales trends, top-selling products, regional performance, and monthly revenue growth. It is designed to help business users make informed decisions by transforming raw sales data into actionable insights.
 
 ## 🚀 Features:
